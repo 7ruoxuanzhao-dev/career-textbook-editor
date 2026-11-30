@@ -58,3 +58,11 @@
 > 请只审读第二节末段，保留学生访谈原话，重点看结论能否从案例中得出。先给我优化建议。
 
 [教师使用说明](career-textbook-editor/教师试用说明.txt) · [技能主文件](career-textbook-editor/SKILL.md) · [写作与去 AI 化标准](career-textbook-editor/references/writing-standards.md)
+
+## 使用许可与商业授权
+
+「生涯教材助手」面向教师、编辑及教材编写人员免费提供，可用于教学、编写和审稿，包括编写拟公开出版的教材。编者取得稿酬、版税或审稿报酬，无须就使用本助手另行申请授权。生成稿件仅供写稿参考，请编者核实并审定。
+
+欢迎为非商业目的修改和分享本项目，分享时请注明来源、保留许可声明，并说明所作改动。**销售本技能包或修改版，或将本项目的原创指令、规则文本及配套文档集成到商业产品或收费服务中，须事先联系发布者并取得书面授权。**
+
+[查看完整使用许可](LICENSE.md) · [联系发布者申请商业授权](https://github.com/7ruoxuanzhao-dev/career-textbook-editor/issues)
