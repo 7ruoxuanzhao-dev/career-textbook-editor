@@ -1,6 +1,6 @@
 # 生涯教材助手
 
-[下载完整技能包](career-textbook-editor.zip?raw=true)　｜　[查看教师使用说明](career-textbook-editor/教师使用说明.txt)　｜　[浏览教材编写知识库](career-textbook-editor/教材编写知识库/00%20首页.md)
+[下载完整技能包](https://github.com/7ruoxuanzhao-dev/career-textbook-editor/raw/refs/heads/main/career-textbook-editor.zip)　｜　[查看教师使用说明](教师使用说明.txt)　｜　[浏览教材编写知识库](教材编写知识库/00%20首页.md)
 
 ## 一、工具简介
 
@@ -16,11 +16,11 @@
 
 | 组成部分 | 主要内容 |
 |---|---|
-| [核心指令](career-textbook-editor/SKILL.md) | 规定助手的工作方式、任务识别、指令调用、编写权限及人机协作机制 |
-| [编写规范](career-textbook-editor/references) | 包含工作流程、内容编写、语言表达、教学设计、资料核实、质量检查六大模块 |
-| [示范样例](career-textbook-editor/examples) | 收录教材正文编写、语言表达优化、初稿审读与修改等示范样例 |
-| [教材编写知识库](career-textbook-editor/教材编写知识库) | 收录与生涯教育相关的中华优秀传统文化素材及当代人物案例，并按主题分类整理 |
-| [辅助程序](career-textbook-editor/scripts) | 提供中文字数统计、技能文件完整性检查等辅助功能 |
+| [核心指令](SKILL.md) | 规定助手的工作方式、任务识别、指令调用、编写权限及人机协作机制 |
+| [编写规范](https://github.com/7ruoxuanzhao-dev/career-textbook-editor/tree/main/references) | 包含工作流程、内容编写、语言表达、教学设计、资料核实、质量检查六大模块 |
+| [示范样例](https://github.com/7ruoxuanzhao-dev/career-textbook-editor/tree/main/examples) | 收录教材正文编写、语言表达优化、初稿审读与修改等示范样例 |
+| [教材编写知识库](https://github.com/7ruoxuanzhao-dev/career-textbook-editor/tree/main/教材编写知识库) | 收录与生涯教育相关的中华优秀传统文化素材及当代人物案例，并按主题分类整理 |
+| [辅助程序](https://github.com/7ruoxuanzhao-dev/career-textbook-editor/tree/main/scripts) | 提供中文字数统计、技能文件完整性检查等辅助功能 |
 
 其中，编写规范是本工具的核心内容。六大模块分别从以下方面对教材编写提出具体要求。
 
@@ -130,7 +130,7 @@
 
 适用于支持本地上传、导入 Skill 的 AI 智能体。
 
-**第一步**　点击[下载生涯教材助手技能包](career-textbook-editor.zip?raw=true)，将压缩包保存至本地。
+**第一步**　点击[下载生涯教材助手技能包](https://github.com/7ruoxuanzhao-dev/career-textbook-editor/raw/refs/heads/main/career-textbook-editor.zip)，将压缩包保存至本地。
 
 **第二步**　在所使用的 AI 智能体中找到技能（Skills）管理功能，选择导入本地技能，上传下载的压缩包。部分平台需要先解压，再导入文件夹。
 
